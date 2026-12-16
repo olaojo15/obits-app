@@ -1,11 +1,11 @@
 <!doctype html><html lang="en-GB"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="theme-color" content="#faf7ee"><title>Obits</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#faf7ee;color:#222d29;font:17px/1.55 Georgia,serif}header,nav,.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}header{padding:12px 3%;border-bottom:3px double #918e7c}b{font:bold 38px Georgia;letter-spacing:-2px;margin-right:auto}i{color:#ad4024}button,input,textarea,select{font:16px system-ui;color:inherit;background:transparent;border:1px solid #c9c4b6;border-radius:9px;padding:11px;min-height:45px}button,select{cursor:pointer}button:hover,.active{background:#eee6d6}button.primary{background:#234e43;color:white;border-color:#234e43}small,label,summary,a{font:14px/1.5 system-ui;color:#705744}summary{cursor:pointer;padding:12px 0}input,textarea{width:100%;background:#fffdf7;margin:5px 0 12px}textarea{resize:vertical;min-height:110px;line-height:1.5}main{display:grid;grid-template-columns:36% 64%;height:calc(100dvh - 74px)}aside,article{overflow:auto;padding:20px}aside{border-right:1px solid #d7cfbf}article{padding:4vw}h1,h2,p{font-weight:400;margin:0 0 18px}h1{font-size:clamp(26px,3vw,43px);line-height:1.12;letter-spacing:-.03em}p{font-size:clamp(20px,2vw,27px);white-space:pre-wrap;overflow-wrap:anywhere}.item{width:100%;text-align:left;border:0;border-radius:0;border-bottom:1px solid #d7cfbf;font:17px/1.35 Georgia;padding:15px 10px}.item strong{display:block;font-size:21px}.item small{display:block;margin-top:5px}section{border-top:1px solid #d7cfbf;margin:24px 0;padding-top:18px}dialog,.gate{width:min(94%,540px);background:#faf7ee;color:inherit;padding:26px;border:none;border-radius:14px}.gate{margin:8vh auto}dialog::backdrop{background:#17292199}#status{font-size:12px}.back{display:none}#reader{max-width:760px;margin:auto}a{padding:8px}button:disabled{opacity:.5} @media(max-width:760px){main{display:block;height:auto}article,body.reading aside{display:none}body.reading article,.back{display:block}.back{margin-bottom:20px}header{position:sticky;top:0;background:#faf7ee}#status{width:100%;order:5}b{font-size:32px}}
-[hidden]{display:none!important}#gate{border-top:4px double #234e43}#gate b{font-size:64px}#gate h2{margin:16px 0 8px}#gate form{border-bottom:1px solid #cec6b3;padding-bottom:16px}#gate small{display:block;margin:10px 0;color:#a43516}#gate .primary{width:100%}#gate button{margin:5px 0}#reader section{scroll-margin:82px}.item.active{box-shadow:inset 3px 0 #a44428}#count{display:block;margin:16px 0 4px;letter-spacing:.08em;text-transform:uppercase;font-size:12px}#reader section>small{display:block;color:#ad4024;margin-bottom:10px;font-variant-numeric:tabular-nums}#reader section:target{background:#eee6d6}#sheet{max-height:90dvh}#sheet nav{position:sticky;bottom:0;background:#faf7ee;padding:10px 0}#sheet textarea{font:19px/1.45 Georgia}#setup a{display:inline-block;padding:6px 0}.chosen{border-top:2px solid #ad4024}@media(max-width:420px){header{gap:4px}header button{font-size:14px;padding:8px}.gate{padding:14px}} .years{display:inline-block;white-space:nowrap;border-radius:5px;color:#234e43;background:#dfe9df;font:600 13px/1.55 system-ui;font-variant-numeric:tabular-nums;padding:1px 7px;margin-left:7px;letter-spacing:.02em}.yearFields{display:flex;gap:12px}.yearFields label{flex:1}#trust{display:flex;align-items:center;gap:12px;color:#234e43;font-weight:600;min-height:48px}#remember{width:22px;height:22px;min-height:0;margin:0;accent-color:#234e43}#version{font:12px system-ui;color:#746c5f;margin-top:16px}.years{font-size:14px;background:#d9e9dc;color:#143f33}#trustNote{display:block;margin-bottom:12px}#updateNow{font-size:13px}</style>
-<div id="gate" class="gate"><b>Obits<i>.</i></b><h2 id="prompt"></h2><form id="login"><div id="setup"><a target="_blank" rel="noreferrer" href="https://github.com/settings/personal-access-tokens/new?name=Obits&target_name=olaojo15&contents=write">Create a fine-grained token on GitHub ↗</a><br><label>Private GitHub token for olaojo15/obits only<br>Give Contents read and write access.</label><input aria-label="GitHub token" id="token" type="password" autocomplete="off"></div><label>Obits passcode<input placeholder="At least 6 characters" id="pin" type="password" minlength="6" required></label><label id="repeat">Confirm passcode<input id="again" type="password"></label><label id="trust"><input id="remember" type="checkbox">Keep unlocked on this device</label><label id="trustNote">Anyone using this browser can read and edit Obits until you tap Lock.</label><button class="primary" id="enter">Unlock</button></form><small id="error" role="alert"></small><button id="demo">Try with fictional lives</button><details><summary>About this lock</summary>Use a long, unique passcode. It protects the GitHub token on this device. Your entries are stored in the private repository and are visible to anyone with repository access. Set up each device separately. <button onclick="reset()">Reconnect this device</button></details><div id="version">Obits 1.3 · <a href="?v=13" onclick="latest();return false">Check for updates</a></div></div>
+[hidden]{display:none!important}#gate{border-top:4px double #234e43}#gate b{font-size:64px}#gate h2{margin:16px 0 8px}#gate form{border-bottom:1px solid #cec6b3;padding-bottom:16px}#gate small{display:block;margin:10px 0;color:#a43516}#gate .primary{width:100%}#gate button{margin:5px 0}#reader section{scroll-margin:82px}.item.active{box-shadow:inset 3px 0 #a44428}#count{display:block;margin:16px 0 4px;letter-spacing:.08em;text-transform:uppercase;font-size:12px}#reader section>small{display:block;color:#ad4024;margin-bottom:10px;font-variant-numeric:tabular-nums}#reader section:target{background:#eee6d6}#sheet{max-height:90dvh}#sheet nav{position:sticky;bottom:0;background:#faf7ee;padding:10px 0}#sheet textarea{font:19px/1.45 Georgia}#setup a{display:inline-block;padding:6px 0}.chosen{border-top:2px solid #ad4024}@media(max-width:420px){header{gap:4px}header button{font-size:14px;padding:8px}.gate{padding:14px}} .years{display:inline-block;white-space:nowrap;border-radius:5px;color:#234e43;background:#dfe9df;font:600 13px/1.55 system-ui;font-variant-numeric:tabular-nums;padding:1px 7px;margin-left:7px;letter-spacing:.02em}.yearFields{display:flex;gap:12px}.yearFields label{flex:1}#trust{display:flex;align-items:center;gap:12px;color:#234e43;font-weight:600;min-height:48px}#remember{width:22px;height:22px;min-height:0;margin:0;accent-color:#234e43}#version{font:12px system-ui;color:#746c5f;margin-top:16px}.years{font-size:14px;background:#d9e9dc;color:#143f33}#trustNote{display:block;margin-bottom:12px}#updateNow{font-size:13px}.lookup{margin:14px 0;font:15px/1.55 system-ui;color:#234e43}.lookup button{margin:5px}#autoLabel{display:flex;gap:10px;align-items:center;min-height:46px}#autoYears{width:20px;min-height:20px;accent-color:#234e43;margin:0}</style>
+<div id="gate" class="gate"><b>Obits<i>.</i></b><h2 id="prompt"></h2><form id="login"><div id="setup"><a target="_blank" rel="noreferrer" href="https://github.com/settings/personal-access-tokens/new?name=Obits&target_name=olaojo15&contents=write">Create a fine-grained token on GitHub ↗</a><br><label>Private GitHub token for olaojo15/obits only<br>Give Contents read and write access.</label><input aria-label="GitHub token" id="token" type="password" autocomplete="off"></div><label>Obits passcode<input placeholder="At least 6 characters" id="pin" type="password" minlength="6" required></label><label id="repeat">Confirm passcode<input id="again" type="password"></label><label id="trust"><input id="remember" type="checkbox">Keep unlocked on this device</label><label id="trustNote">Anyone using this browser can read and edit Obits until you tap Lock.</label><button class="primary" id="enter">Unlock</button></form><small id="error" role="alert"></small><button id="demo">Try with fictional lives</button><details><summary>About this lock</summary>Use a long, unique passcode. It protects the GitHub token on this device. Your entries are stored in the private repository and are visible to anyone with repository access. Set up each device separately. <button onclick="reset()">Reconnect this device</button></details><div id="version">Obits 1.4 · <a href="?v=14" onclick="latest();return false">Check for updates</a></div></div>
 <div id="app" hidden><header><b>Obits<i>.</i></b><small id="status" role="status"></small><button onclick="randomRead()">Shuffle</button><button class="primary" onclick="edit()">＋ Capture</button><button id="lock" onclick="lockDevice()">Lock</button></header>
 <main><aside id="index"><input type="search" id="query" placeholder="Search people, headlines and passages" aria-label="Search collection"><nav><select id="sort" aria-label="Order"><option>Latest added</option><option>A–Z</option></select><button id="stars">★ Saved</button></nav><small id="count"></small><div id="list"></div></aside><article id="page"><button class="back" onclick="backIndex()">← Index</button><div id="reader"></div></article></main></div>
-<dialog id="sheet"><form id="capture"><h2 id="heading"></h2><label>Obituary headline<textarea id="title" required style="min-height:66px"></textarea></label><div class="yearFields"><label>Born (optional)<input id="birth" inputmode="numeric" pattern="[0-9]{4}" maxlength="4"></label><label>Died (optional)<input id="death" inputmode="numeric" pattern="[0-9]{4}" maxlength="4"></label></div><div id="fields"></div><button type="button" onclick="addField('',true)">＋ Another passage</button><details id="extras"><summary>Links and personal notes</summary><label>Links, one per line<textarea id="links"></textarea></label><label>Notes<textarea id="notes"></textarea></label></details><nav><button class="primary" id="save">Save</button><button type="button" onclick="cancelEdit()">Cancel</button></nav><small id="warning" role="alert"></small></form></dialog>
+<dialog id="sheet"><form id="capture"><h2 id="heading"></h2><label>Obituary headline<textarea id="title" required style="min-height:66px"></textarea></label><div class="yearFields"><label>Born (optional)<input id="birth" inputmode="numeric" pattern="[0-9]{4}" maxlength="4"></label><label>Died (optional)<input id="death" inputmode="numeric" pattern="[0-9]{4}" maxlength="4"></label></div><label id="autoLabel"><input type="checkbox" id="autoYears" checked>Find missing dates on Wikidata when saving</label><small>Only the name is sent. Your passages stay private.</small><div id="fields"></div><button type="button" onclick="addField('',true)">＋ Another passage</button><details id="extras"><summary>Links and personal notes</summary><label>Links, one per line<textarea id="links"></textarea></label><label>Notes<textarea id="notes"></textarea></label></details><nav><button class="primary" id="save">Save</button><button type="button" onclick="cancelEdit()">Cancel</button></nav><small id="warning" role="alert"></small></form></dialog>
 <script>
 const $=id=>document.getElementById(id),esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;'),plain=s=>s.replace(/\[([^\]]+)\]\(https?:\/\/[^)]+\)/g,'$1'),norm=s=>plain(s).normalize('NFD').replace(/\p{M}/gu,'').toLowerCase(),keyName='obits.v1',enc=new TextEncoder(),dec=new TextDecoder(),b64=a=>btoa(Array.from(a,c=>String.fromCharCode(c)).join('')),bytes=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0)),url='https://api.github.com/repos/olaojo15/obits/contents/data/lives.json'
 let demoMode=false
@@ -67,7 +67,76 @@ enterApp()
 }catch(err){$('error').textContent=err.name==='OperationError'?'Check your passcode':err.message}finally{$('enter').disabled=false}}
 async function commit(next){if(demoMode){db=next;return}if(busy)throw Error('Sync in progress. Try again.');busy=true;$('status').textContent='Saving…'
 try{let r=await api('PUT',JSON.stringify({message:'Update Obits collection',sha,content:b64(enc.encode(JSON.stringify(next)))}));sha=r.content.sha;db=next;$('status').textContent='Synced'}catch(e){$('status').textContent='Not saved';throw e}finally{busy=false}}
-function lifespan(x){return x.death?'<span class="years">'+esc(x.birth||'?')+'–'+esc(x.death)+'</span>':''}
+
+const lookups=new Map()
+function parseLife(title){
+ const s=plain(title).trim(),name=s.split(/,|;|:|\s+(?:(?:has\s+)?died|dies|is dead|dead|whose|who|at age)\b/i)[0].replace(/\s+\d{1,3}$/,'').trim()
+ if(!/^[\p{L}\p{M} .’'‘\-–]{2,80}$/u.test(name)||name.split(/\s+/).length>8)return null
+ let age=s.match(/\b(?:at|aged?|dies,?)\s+(?:the age of |age )?(\d{1,3})\b/i)||s.match(/,\s*(\d{1,3})\s*[,;]|\s(\d{1,3})$/)
+ return {name,age:Number(age?.[1]||age?.[2]||0),context:s.slice(name.length)}
+}
+function datePart(item,p){
+ const rows=(item.claims?.[p]||[]).filter(c=>c.rank!=='deprecated')
+ const all=rows.map(c=>c.mainsnak?.datavalue?.value)
+ if(!all.length||all.some(d=>!d||d.precision<9||d.before||d.after))return
+ const dates=all.map(d=>d.time.match(/^\+(\d{4})-(\d\d)-(\d\d)T/))
+ if(dates.some(m=>!m)||new Set(dates.map(m=>m[1])).size!==1)return
+ return {y:dates[0][1],md:all.every(d=>d.precision>=11)&&new Set(dates.map(m=>m[0])).size===1?dates[0][2]+dates[0][3]:null}
+}
+const cleanName=s=>norm(s).replace(/[^a-z0-9\p{L}]/gu,'')
+function compareLife(x,person,item){
+ if(!item?.claims?.P31?.some(c=>c.rank!=='deprecated'&&c.mainsnak?.datavalue?.value?.id==='Q5'))return
+ const label=item.labels?.en?.value||'',description=item.descriptions?.en?.value||''
+ if(![label,...(item.aliases?.en||[]).map(a=>a.value)].some(n=>cleanName(n)===cleanName(person.name)))return
+ const b=datePart(item,'P569'),d=datePart(item,'P570')
+ if(!b||!d||+d.y>new Date().getFullYear()||d.y<b.y||d.y-b.y>125||x.birth&&String(x.birth)!==b.y||x.death&&String(x.death)!==d.y)return
+ const diff=d.y-b.y,exact=b.md&&d.md
+ if(person.age&&!(exact?diff-Number(d.md<b.md)===person.age:[diff,diff-1].includes(person.age)))return
+ const words=s=>norm(s).match(/[a-z]{3,}/g)||[],desc=words(description)
+ const common=words(person.context).some(w=>!['and','who','the','for','with','was','from','his','her','that','dies','dead','has','died','age','whose','american','british','english','french','first','new','york'].includes(w)&&desc.includes(w))
+ return {label,description,birth:b.y,death:d.y,yearSource:'https://www.wikidata.org/wiki/'+item.id,confident:!!(person.age&&exact&&common)}
+}
+async function findYears(x){
+ let person=parseLife(x.title)
+ if(!person)return {msg:'Could not identify a name. Enter dates manually.'}
+ const ac=new AbortController(),timer=setTimeout(()=>ac.abort(),8000)
+ async function request(params){
+ const r=await fetch('https://www.wikidata.org/w/api.php?'+new URLSearchParams({format:'json',origin:'*',...params}),{signal:ac.signal,credentials:'omit',referrerPolicy:'no-referrer'})
+ if(!r.ok)throw Error()
+ let data=await r.json();if(data.error)throw Error();return data}
+ try{
+ let search=await request({action:'wbsearchentities',language:'en',search:person.name,type:'item',limit:6})
+ let ids=search.search.map(r=>r.id).filter(id=>/^Q\d+$/.test(id))
+ if(ids.length){
+ let data=await request({action:'wbgetentities',ids:ids.join('|'),props:'labels|descriptions|aliases|claims',languages:'en'})
+ let matches=ids.map(id=>compareLife(x,person,data.entities[id])).filter(Boolean)
+ if(matches.length===1)return {match:matches[0]}
+ if(matches.length>1)return {msg:'Several matches. Please enter dates manually.'}
+ }
+ return {msg:'No clear match with both dates.'}
+ }catch{return {msg:'Wikidata unavailable.'}}finally{clearTimeout(timer)}
+}
+function addYears(x,m){return {...x,birth:x.birth||m.birth,death:x.death||m.death,yearSource:m.yearSource}}
+function yearPanel(x){
+ if(x.birth&&x.death)return ''
+ let r=lookups.get(x.id),m=r?.match
+ return '<div class="lookup" role="status">'+(m?'<a href="'+esc(m.yearSource)+'" target="_blank" rel="noreferrer">'+esc(m.label)+' · '+m.birth+'–'+m.death+' ↗</a> '+esc(m.description)+' <button onclick="useMatch()">Use dates</button>':esc(r?.msg||'Dates pending.')+' <button onclick="retryYears()" '+(r?.loading?'disabled':'')+'>Find dates on Wikidata</button>')+'</div>'
+}
+async function retryYears(){
+ const x=selected
+ lookups.set(x.id,{loading:true,msg:'Checking Wikidata…'});render()
+ const r=await findYears(x)
+ if(db.includes(x))lookups.set(x.id,r);else lookups.delete(x.id)
+ if(selected===x)render()
+}
+async function useMatch(){
+ const x=selected,m=lookups.get(x.id)?.match
+ if(!m||busy||x.birth&&x.death)return
+ const y=addYears(x,m)
+ try{await commit(db.map(z=>z===x?y:z));lookups.delete(x.id);if(selected===x)selected=y;render()}catch(e){alert(e.message)}
+}
+
+function lifespan(x){return (x.death||x.birth)?'<span class="years">'+esc(x.birth||'?')+'–'+esc(x.death||'?')+'</span>':''}
 function indexList(){
 let q=norm($('query').value.trim()),rows=db.map((x,i)=>({x,i})).reverse().filter(({x})=>(!only||x.stars?.length)&&norm([x.title,x.birth,x.death,...x.quotes,...x.notes].join(' ')).includes(q))
 if($('sort').selectedIndex)rows.sort((a,b)=>a.x.title.localeCompare(b.x.title))
@@ -83,7 +152,7 @@ selected=db[i];document.body.classList.add('reading');render();$('page').scrollT
 function backIndex(){document.body.classList.remove('reading');window.scrollTo(0,scrollY0)}
 function randomRead(){let a=db.flatMap((x,i)=>x.quotes.map((_,j)=>[i,j]));if(a.length)show(...a[Math.floor(Math.random()*a.length)])}
 function render(){indexList();let x=selected;if(!x)return
-$('reader').innerHTML=(historyStack.length?'<button onclick="previousLife()">← Previous life</button><br><br>':'')+'<h1>'+esc(x.title)+'</h1><nav>'+(x.yearSource&&/^https:\/\//.test(x.yearSource)?'<a target="_blank" rel="noreferrer" href="'+esc(x.yearSource)+'">'+esc(x.birth||'?')+'–'+esc(x.death)+' ↗</a>':'')+'<button onclick="edit(true)">Edit / add passages</button>'+x.links.filter(l=>/^https?:\/\//.test(l)).map((l,i)=>'<a target="_blank" rel="noreferrer" href="'+esc(l)+'">Source '+(i+1)+' ↗</a>').join('')+'</nav>'+(x.quotes.map((p,j)=>'<section id="q'+j+'"><small>'+String(j+1).padStart(2,'0')+' / '+x.quotes.length+'</small><p>'+esc(plain(p))+'</p><nav><button onclick="star('+j+',this)">'+(x.stars?.includes(j)?'★ Saved':'☆ Save')+'</button><button onclick="related('+j+')">Similar passages ↗</button></nav><div id="r'+j+'"></div></section>').join('')||'<p>No passages yet.</p>')+(x.notes.length?'<section>My notes<p>'+esc(plain(x.notes.join('\n')))+'</p></section>':'')}
+$('reader').innerHTML=(historyStack.length?'<button onclick="previousLife()">← Previous life</button><br><br>':'')+'<h1>'+esc(x.title)+'</h1><nav>'+(x.yearSource&&/^https:\/\//.test(x.yearSource)?'<a target="_blank" rel="noreferrer" href="'+esc(x.yearSource)+'">'+esc(x.birth||'?')+'–'+esc(x.death)+' ↗</a>':'')+'<button onclick="edit(true)">Edit / add passages</button>'+x.links.filter(l=>/^https?:\/\//.test(l)).map((l,i)=>'<a target="_blank" rel="noreferrer" href="'+esc(l)+'">Source '+(i+1)+' ↗</a>').join('')+'</nav>'+yearPanel(x)+(x.quotes.map((p,j)=>'<section id="q'+j+'"><small>'+String(j+1).padStart(2,'0')+' / '+x.quotes.length+'</small><p>'+esc(plain(p))+'</p><nav><button onclick="star('+j+',this)">'+(x.stars?.includes(j)?'★ Saved':'☆ Save')+'</button><button onclick="related('+j+')">Similar passages ↗</button></nav><div id="r'+j+'"></div></section>').join('')||'<p>No passages yet.</p>')+(x.notes.length?'<section>My notes<p>'+esc(plain(x.notes.join('\n')))+'</p></section>':'')}
 async function star(j,btn){let x=selected,s=new Set(x.stars);if(s.has(j))s.delete(j);else s.add(j);let y={...x,stars:[...s]}
 try{await commit(db.map(z=>z===x?y:z));if(selected===x){selected=y;btn.textContent=s.has(j)?'★ Saved':'☆ Save'}indexList()}catch(e){alert(e.message)}}
 const groups=['rejected rejection refused failure failed turned down dismissed','mother father parents childhood raised grew up family','work craft practice practising artist painting writing wrote','chance luck accident unexpected lucky opportunity','school university teacher education student taught','love marriage married husband wife','barrier discrimination racism racial prejudice segregation','money paid salary rich poor poverty','humour funny laughed joke comedy','fear afraid courage brave risk','ambition dream wanted determined goal','quit resigned retirement retired leaving']
@@ -92,7 +161,7 @@ groups.forEach((g,i)=>{if(g.split(' ').some(w=>new RegExp('\\b'+w+'\\b').test(s)
 function matches(x,j){let a=terms(x.quotes[j]);return db.flatMap((y,i)=>y===x?[]:y.quotes.map((p,k)=>{let t=terms(p),score=0;for(let w of t)if(a.has(w))score+=w.startsWith('#')?4:1;return {i,k,score:score/Math.sqrt(t.size+5),p}})).filter(r=>r.score).sort((a,b)=>b.score-a.score).slice(0,3)}
 function related(j){let box=$('r'+j);if(box.innerHTML){box.innerHTML='';return}box.innerHTML=matches(selected,j).map(({p,i,k})=>'<button class="item" onclick="show('+i+','+k+')"><small>'+esc(db[i].title.split(',')[0])+'</small>'+esc(plain(p))+'</button>').join('')||'No close matches yet.'}
 function addField(value='',focus=false){let l=document.createElement('label'),t=document.createElement('textarea');l.textContent='Passage '+($('fields').children.length+1);t.value=value;t.placeholder='Paste a passage here';l.append(t);$('fields').append(l);if(focus)t.focus()}
-function edit(current=false){if(busy)return;editing=current?selected:null;$('heading').textContent=current?'Edit life':'New life';$('title').value=editing?.title||'';for(let f of ['birth','death'])$(f).value=editing?.[f]||'';$('fields').replaceChildren();editing?.quotes.forEach(p=>addField(p));addField();for(let f of ['links','notes'])$(f).value=editing?.[f].join('\n')||'';$('warning').textContent='';$('extras').open=false;$('sheet').showModal();$('sheet').scrollTop=0}
+function edit(current=false){if(busy)return;$('autoYears').checked=!current||(!selected.birth||!selected.death);editing=current?selected:null;$('heading').textContent=current?'Edit life':'New life';$('title').value=editing?.title||'';for(let f of ['birth','death'])$(f).value=editing?.[f]||'';$('fields').replaceChildren();editing?.quotes.forEach(p=>addField(p));addField();for(let f of ['links','notes'])$(f).value=editing?.[f].join('\n')||'';$('warning').textContent='';$('extras').open=false;$('sheet').showModal();$('sheet').scrollTop=0}
 function cancelEdit(){if(!$('save').disabled&&confirm('Discard unsaved changes?'))$('sheet').close()}
 $('sheet').oncancel=e=>{e.preventDefault();cancelEdit()}
 $('capture').onsubmit=async e=>{e.preventDefault();let title=$('title').value.trim(),quotes=[],stars=[],lines=f=>$(f).value.split('\n').map(s=>s.trim()).filter(Boolean)
@@ -101,9 +170,17 @@ Array.from($('fields').querySelectorAll('textarea')).forEach((t,i)=>{if(t.value.
 if(editing&&quotes.length<editing.quotes.length&&!confirm('Save with fewer passages?'))return
 if(db.some(x=>x!==editing&&norm(x.title)===norm(title))&&!confirm('Headline already exists. Save another copy?'))return
 let birth=$('birth').value,death=$('death').value
-if((birth||death)&&(!death||birth>death||+death>new Date().getFullYear())){$('warning').textContent='Check the year of death and the order of the dates.';return}
+if((birth&&death&&birth>death)||+birth>new Date().getFullYear()||+death>new Date().getFullYear()){$('warning').textContent='Check the year of death and the order of the dates.';return}
 let y={...editing,birth,death,yearSource:editing?.birth===birth&&editing?.death===death?editing?.yearSource:undefined,id:editing?.id||crypto.randomUUID(),title,quotes,stars,links:lines('links'),notes:lines('notes')};$('save').disabled=true
-try{await commit(editing?db.map(z=>z===editing?y:z):[...db,y]);$('sheet').close();$('query').value='';only=false;$('stars').classList.remove('active');show(db.indexOf(y))}catch(err){$('warning').textContent=err.message}finally{$('save').disabled=false}}
+try{
+if($('autoYears').checked&&(!birth||!death)){
+$('save').textContent='Checking Wikidata…'
+let controls=Array.from($('capture').elements).filter(el=>!el.disabled)
+controls.forEach(el=>el.disabled=true)
+try{let r=await findYears(y);lookups.set(y.id,r);if(r.match?.confident)y=addYears(y,r.match)}
+finally{controls.forEach(el=>el.disabled=false);$('save').textContent='Saving…'}
+}else lookups.delete(y.id)
+await commit(editing?db.map(z=>z===editing?y:z):[...db,y]);$('sheet').close();$('query').value='';only=false;$('stars').classList.remove('active');show(db.indexOf(y))}catch(err){$('warning').textContent=err.message}finally{$('save').disabled=false;$('save').textContent='Save'}}
 $('demo').onclick=()=>{
 demoMode=true;db=[
 ['Iris Vale, Keeper of a Seaside Cinema, Dies at 86','Her father taught her to change a reel without losing a frame.','She refused to sell the last seat in the balcony. It was where she sat to watch the endings.'],
@@ -117,7 +194,7 @@ async function checkBuild(){try{
 const r=await fetch(location.pathname+'?check='+Date.now(),{cache:'no-store'})
 if(!r.ok)return
 const remote=(await r.text()).match(/<div id="version">Obits ([0-9.]+)/)
-if(remote&&remote[1]!=='1.3'&&!document.getElementById('updateNow')){
+if(remote&&remote[1]!=='1.4'&&!document.getElementById('updateNow')){
 let b=document.createElement('button');b.id='updateNow';b.textContent='Update Obits';b.onclick=latest;document.querySelector('header').prepend(b)
 $('version').firstChild.textContent='New version available · '
 }
