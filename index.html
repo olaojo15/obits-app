@@ -189,7 +189,7 @@ demoMode=true;db=[
 ].map(([title,...quotes],i)=>({title,quotes,birth:['1938','1945','1932'][i],death:'2024',id:'example'+i,links:[],notes:[]}));selected=db.at(-1);$('gate').hidden=true;$('app').hidden=false;$('status').textContent='Fictional preview · changes temporary';$('lock').textContent='Exit preview';render()}
 let hiddenAt=0
 document.addEventListener('visibilitychange',()=>{if(!auth||$('gate').hidden===false||demoMode)return;if(document.hidden)hiddenAt=Date.now();else if(!$('sheet').open&&!busy){if(trusted&&localStorage.getItem(rememberKey)!==vaultId())return location.reload();if(!trusted&&hiddenAt&&Date.now()-hiddenAt>300000)location.reload();else refresh().catch(()=>$('status').textContent='Sync unavailable')}})
-resume()
+if(location.hash==='#preview'){$('demo').click();history.replaceState(null,'',location.pathname+location.search)}else resume()
 async function checkBuild(){try{
 const r=await fetch(location.pathname+'?check='+Date.now(),{cache:'no-store'})
 if(!r.ok)return
